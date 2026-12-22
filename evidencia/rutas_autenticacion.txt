@@ -1,0 +1,9 @@
+Received: from MW4PR20MB5204.namprd20.prod.outlook.com (::1) by
+Received: from BYAPR06CA0011.namprd06.prod.outlook.com (2603:10b6:a03:d4::24)
+Received: from SJ5PEPF000001ED.namprd05.prod.outlook.com
+Authentication-Results: spf=pass (sender IP is 52.101.46.129)
+Received-SPF: Pass (protection.outlook.com: domain of educacion.gob.ec
+Received: from CO1PR03CU002.outbound.protection.outlook.com (52.101.46.129) by
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+Received: from DM6PR08MB6348.namprd08.prod.outlook.com (2603:10b6:5:1ea::19)
+Received: from DM6PR08MB6348.namprd08.prod.outlook.com

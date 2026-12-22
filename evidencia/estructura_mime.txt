@@ -1,0 +1,32 @@
+Content-Type: multipart/alternative;
+Content-Transfer-Encoding: 8bit
+Content-Type: text/plain; charset=us-ascii
+Content-Type: multipart/related;
+Content-Type: text/html; charset=us-ascii
+Content-Type: image/png; name=embed0
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed0"
+Content-Type: image/jpeg; name=embed1
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed1"
+Content-Type: image/jpeg; name=embed2
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed2"
+Content-Type: image/jpeg; name=embed3
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed3"
+Content-Type: image/png; name=embed4
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed4"
+Content-Type: image/png; name=embed5
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed5"
+Content-Type: image/png; name=embed6
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed6"
+Content-Type: image/png; name=embed7
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed7"
+Content-Type: image/jpeg; name=embed8
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="embed8"
